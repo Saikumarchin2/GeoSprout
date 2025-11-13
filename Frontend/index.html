@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoSprout Technologies</title>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header img {
+      height: 110px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      color: #2e7d32;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #2e7d32;
+    }
+
+    .demo-btn {
+      background: #2e7d32;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      height: 550px;
+      background: linear-gradient(rgba(0,80,0,0.45), rgba(0,80,0,0.45)),
+                  url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 0 30px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      max-width: 900px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 800px;
+      font-size: 19px;
+      margin-bottom: 20px;
+    }
+
+    /* SECTION TITLE */
+    h2.section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-top: 70px;
+      margin-bottom: 20px;
+      color: #2e7d32;
+    }
+
+    /* TABS */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin-top: 15px;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .tab {
+      padding: 12px 25px;
+      background: #f2f2f2;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab.active {
+      background: #2e7d32;
+      color: white;
+    }
+
+    /* FEATURES */
+    .feature-boxes {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 50px;
+      flex-wrap: wrap;
+    }
+
+    .feature-card {
+      background: white;
+      width: 330px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    /* IMPACT */
+    .impact {
+      padding: 60px 20px;
+      background: linear-gradient(rgba(104,205,104,0.45), rgba(0,0,0,0.45));
+      color: white;
+      text-align: center;
+    }
+
+    .impact .stats {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    /* FAQ */
+    .faq-container {
+      max-width: 700px;
+      margin: auto;
+      text-align: left;
+    }
+
+    .faq-box {
+      padding: 15px;
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+
+    .faq-box summary {
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #d7ead7;
+      padding: 50px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    footer img {
+      height: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-container">
+    <img src="./public/GeoFarm.png" alt="Logo" />
+    <h1>GeoSprout Technologies</h1>
+  </div>
+
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#offer">What We Offer</a>
+    <a href="#serve">Who We Serve</a>
+    <a href="#impact">Impact</a>
+    <a href="#faq">FAQs</a>
+  </nav>
+
+  <a class="demo-btn" href="#">Book a Demo</a>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <h1>GeoSprout Technologies — Smart Farming. From FARM to HOME🏡</h1>
+  <p>We help farmers and agribusinesses grow smarter, stay compliant, and access financing effortlessly.</p>
+  <a class="demo-btn" href="#">Book a Demo</a>
+</section>
+
+<!-- WHAT WE OFFER -->
+<section id="offer">
+  <h2 class="section-title">What We Offer</h2>
+
+  <div class="tabs">
+    <div class="tab active">IoT & AI Farm Intelligence</div>
+    <div class="tab">Drone & Satellite Monitoring</div>
+    <div class="tab">Agri-Fintech & Risk Scoring</div>
+    <div class="tab">Marketplace & Carbon Platform</div>
+  </div>
+
+  <div class="feature-boxes">
+    <div class="feature-card">
+      <h3>IoT & AI Farm Intelligence</h3>
+      <ul>
+        <li>Smart soil & water sensors</li>
+        <li>AI crop disease detection</li>
+        <li>Voice-based Smart Kisan Assistant</li>
+        <li>Real-time irrigation automation</li>
+      </ul>
+    </div>
+
+    <div class="feature-card">
+      <h3>Drone & Satellite Monitoring</h3>
+      <ul>
+        <li>NDVI crop health mapping</li>
+        <li>Drone-based pest analysis</li>
+        <li>Geo-tagged field audits</li>
+        <li>High-frequency insights</li>
+      </ul>
+    </div>
+
+    <div class="feature-card">
+      <h3>Agri-Fintech & Risk Scoring</h3>
+      <ul>
+        <li>Digital farmer credit scoring</li>
+        <li>Loan & insurance integrations</li>
+        <li>Verified farmer datasets</li>
+        <li>AI-powered risk reduction</li>
+      </ul>
+    </div>
+
+    <div class="feature-card">
+      <h3>Marketplace & Carbon Platform</h3>
+      <ul>
+        <li>Farmer-to-buyer marketplace</li>
+        <li>Input supply ordering</li>
+        <li>Carbon credit measurement</li>
+        <li>Data-as-a-Service APIs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE SERVE -->
+<section id="serve">
+  <h2 class="section-title">Who We Serve</h2>
+
+  <div class="feature-boxes">
+    <div class="feature-card">
+      <h3>Farmers & FPOs</h3>
+      <ul>
+        <li>Increase yields with AI advisory</li>
+        <li>Lower input cost with automation</li>
+        <li>Instant financing & insurance access</li>
+        <li>Earn carbon credits</li>
+      </ul>
+    </div>
+
+    <div class="feature-card">
+      <h3>Agribusinesses & Exporters</h3>
+      <ul>
+        <li>Verified farmer data</li>
+        <li>Real-time supply forecasting</li>
+        <li>Compliance-ready traceability</li>
+        <li>Easy procurement workflows</li>
+      </ul>
+    </div>
+
+    <div class="feature-card">
+      <h3>Financiers & Insurers</h3>
+      <ul>
+        <li>AI-based risk scoring</li>
+        <li>Low-default loan portfolios</li>
+        <li>Crop-stage claim validation</li>
+        <li>Digital underwriting workflows</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact" class="impact">
+  <h2 class="section-title" style="color:white;">Our Impact</h2>
+  <div class="stats">
+    <div><h3>3000+</h3><p>Farmers Onboarded</p></div>
+    <div><h3>25+</h3><p>Local Cooperatives</p></div>
+    <div><h3>40+</h3><p>Enterprise Partners</p></div>
+    <div><h3>4</h3><p>Countries Served</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+  <h2 class="section-title">FAQs</h2>
+
+  <div class="faq-container">
+    <details class="faq-box">
+      <summary>How do we get your services?</summary>
+      <p>Fill out the demo form—our team will reach out immediately.</p>
+    </details>
+
+    <details class="faq-box">
+      <summary>How does GeoSprout help farmers?</summary>
+      <p>We provide AI advisory, compliance tools, and smart farming technology.</p>
+    </details>
+
+    <details class="faq-box">
+      <summary>How much can yields increase?</summary>
+      <p>On average, farmers experience 15–20% higher yields.</p>
+    </details>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <img src="./public/GeoFarm.png" alt="Logo" />
+    <p>Smart Farming. Global Compliance. Financing Unlocked.</p>
+  </div>
+
+  <div>
+    <h3>Company</h3>
+    <p>Home</p>
+    <p>About Us</p>
+    <p>Solutions</p>
+    <p>Contact</p>
+  </div>
+
+  <div>
+    <h3>Contact</h3>
+    <p>Founder & CEO: Mukkamula Saikumar</p>
+    <p>Email: info@agrisense.in</p>
+    <p>Phone: +91 9949263667</p>
+  </div>
+</footer>
+
+</body>
+</html>
